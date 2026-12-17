@@ -1,0 +1,11 @@
+fastapi==0.128.0
+uvicorn[standard]==0.40.0
+SQLAlchemy==2.0.45
+psycopg[binary]==3.3.2
+pydantic[email]==2.12.5
+python-dotenv==1.2.1
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+# passlib does not work with newer bcrypt releases, so keep this pin
+bcrypt==4.0.1
+httpx==0.28.1
